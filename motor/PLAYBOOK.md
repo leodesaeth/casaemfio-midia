@@ -32,6 +32,6 @@ Nomes: 01 cortininha, 02 top faixa, 03 triangular, 04 calcinha ajustável, 05 to
 22 costas cruzadas, 23 triângulo com franjas, 24 asa-delta, 25 argolas laterais, 26 chapéu aba larga, 27 viseira, 28 panamá.
 
 ## Regras fixas
-- Legenda sempre com "(imagens ilustrativas feitas com IA)"; isAiGenerated/isAigc true quando houver imagem de IA.
+- Não escrever "IA" na imagem nem na legenda. Divulgação SÓ pelo rótulo oficial: isAiGenerated (Instagram/Facebook) e isAigc (TikTok) = true sempre que houver foto de IA (obrigatório desde 02/12/2026; sem isso o post sai das recomendações).
 - Vó Fiinha é personagem virtual: dizer isso quando ela aparece.
 - Sem promessa de renda, depoimento inventado, contagem regressiva, "de/por", palavra "receita". Dicas técnicas só se forem corretas.

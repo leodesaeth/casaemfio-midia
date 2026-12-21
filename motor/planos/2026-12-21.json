@@ -1,0 +1,146 @@
+{
+ "data": "2026-12-21",
+ "itens": [
+  {
+   "tipo": "ranking",
+   "nome": "P1_Qual_voce_usaria",
+   "hora": "12:00",
+   "capa": "23_modelo@0.2",
+   "titulo": "Qual desses biquínis de crochê",
+   "destaque": "você usaria?",
+   "itens": [
+    [
+     "21_modelo@0.2",
+     "Bandeau com argola"
+    ],
+    [
+     "22_modelo@0.25",
+     "Costas cruzadas"
+    ],
+    [
+     "23_modelo@0.2",
+     "Triângulo com franjas"
+    ],
+    [
+     "24_modelo@0.25",
+     "Asa-delta"
+    ],
+    [
+     "25_modelo@0.15",
+     "Argolas laterais"
+    ]
+   ],
+   "fim": "Qual você usaria?",
+   "cta": "Comenta o número",
+   "nota": "(eu sou do 3)"
+  },
+  {
+   "tipo": "carrossel",
+   "nome": "T_5_tendencias",
+   "hora": "18:00",
+   "capa": "21_modelo@0.2",
+   "titulo": "5 tendências de crochê",
+   "destaque": "pra praia nesse verão",
+   "chip": "salva pra fazer depois",
+   "itens": [
+    [
+     "21_modelo@0.2",
+     "Argolas",
+     "nas laterais e no meio do top: dão acabamento de loja"
+    ],
+    [
+     "23_modelo@0.2",
+     "Franjas",
+     "movimento na praia e na foto, ótimas pra tops"
+    ],
+    [
+     "22_modelo@0.25",
+     "Costas cruzadas",
+     "alças que cruzam atrás e seguram melhor"
+    ],
+    [
+     "26_modelo@0.3",
+     "Chapéu de aba larga",
+     "o acessório de crochê do verão, com faixa colorida"
+    ],
+    [
+     "poch_pochete_girassol@0.45",
+     "Pochete com flores",
+     "quadradinhos de flor no lugar da bolsa de palha"
+    ]
+   ],
+   "fim": "Qual você vai fazer primeiro?",
+   "fim_destaque": "Comenta de 1 a 5",
+   "fim_sub": "Segue a Casa em Fio pra ver os modelos de perto"
+  },
+  {
+   "tipo": "ab",
+   "nome": "P3_Monta_seu_look",
+   "hora": "21:00",
+   "capa": "26_modelo@0.25",
+   "titulo": "Monta seu look",
+   "sub": "de praia de crochê",
+   "rodadas": [
+    [
+     "Rodada 1: biquíni",
+     "21_modelo@0.2",
+     "25_modelo@0.12"
+    ],
+    [
+     "Rodada 2: chapéu",
+     "26_modelo@0.3",
+     "28_modelo@0.3"
+    ],
+    [
+     "Rodada 3: pochete",
+     "poch_pochete_girassol@0.45",
+     "poch_pochete_square@0.45"
+    ]
+   ],
+   "cta": "Me conta sua combinação",
+   "ex": "ex.: A B A"
+  },
+  {
+   "tipo": "story",
+   "nome": "S1_bom_dia",
+   "foto": "vo_fiinha",
+   "titulo": "Bom dia!",
+   "texto": "Hoje tem modelo novo de crochê de praia aqui no perfil"
+  },
+  {
+   "tipo": "story",
+   "nome": "S2_qual_usaria",
+   "foto": "23_modelo@0.2",
+   "destaque": "Saiu post novo!",
+   "titulo": "",
+   "texto": "Qual biquíni você usaria? Responde o número aqui embaixo"
+  },
+  {
+   "tipo": "story",
+   "nome": "S3_pergunta",
+   "foto": null,
+   "destaque": "Pergunta rápida:",
+   "titulo": "você já faz crochê?",
+   "chips": [
+    "manda 1 = já faço",
+    "manda 2 = quero aprender"
+   ]
+  },
+  {
+   "tipo": "story",
+   "nome": "S4_tendencias",
+   "foto": "26_modelo@0.3",
+   "destaque": "5 tendências",
+   "titulo": "",
+   "texto": "de crochê pra praia. Tá no feed, salva lá!"
+  },
+  {
+   "tipo": "story",
+   "nome": "S5_escolha",
+   "foto": null,
+   "destaque": "Se fosse escolher só um:",
+   "titulo": "biquíni, chapéu ou pochete?",
+   "chips": []
+  }
+ ]
+}

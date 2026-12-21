@@ -23,6 +23,7 @@ def _font(*names):
     return "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FB = _font("/usr/share/fonts/opentype/inter/InterDisplay-Black.otf", "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf")
 FS = _font("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
+VOZ = os.path.join(BASE, "voz")
 YEL, NAVY, CREAM = (255, 212, 59), (20, 43, 61), (247, 241, 230)
 W, H = 1080, 1920
 F = lambda p, s: ImageFont.truetype(p, s)
@@ -70,6 +71,7 @@ def chip(im, s, y, size=54, bg=(255, 255, 255), fg=(17, 17, 17), x=None):
     d.text((x, y), s, font=f, fill=fg); return y + size * 1.25 + 24
 
 def ia(im, y=250):
+    return  # selo visual removido; usar o rótulo de IA da própria plataforma
     d = ImageDraw.Draw(im); f = F(FS, 24); s = "imagem ilustrativa (IA)"; tw = d.textlength(s, font=f)
     d.rounded_rectangle((36, y, 36 + tw + 24, y + 38), radius=8, fill=(0, 0, 0)); d.text((48, y + 5), s, font=f, fill=(255, 255, 255))
 
@@ -98,7 +100,9 @@ def v_ranking(p):
             badge(im, idx, px + 52, py + 52, 40); idx += 1
     text(im, p.get("fim", p["titulo"]), 300, 90)
     text(im, p.get("cta", "Comenta o número"), 1560, 84, hl=True)
-    text(im, p.get("nota", ""), 1700, 54, font=FS, stroke=0); sc.append((im, 2.6)); return sc
+    text(im, p.get("nota", ""), 1700, 54, font=FS, stroke=0); sc.append((im, 2.6))
+    v = [p.get("voz_intro", "intro")] + ["n%d" % i for i in range(1, n + 1)] + [p.get("voz_fim", "cta_numero")]
+    return voiced(sc, v)
 
 def _split(a, b, titulo):
     im = Image.new("RGB", (W, H), CREAM); im.paste(photo(a, W, 860), (0, 200)); im.paste(photo(b, W, 860), (0, 1080))
@@ -116,7 +120,8 @@ def v_ab(p):
     for t, a, b in p["rodadas"]: sc.append((_split(a, b, t), 2.6))
     im = Image.new("RGB", (W, H), NAVY); y = text(im, p.get("cta", "Me conta sua combinação"), 640, 96)
     y = text(im, p.get("ex", "ex.: A B A"), y + 30, 110, hl=True); text(im, "Comenta aqui embaixo", y + 120, 70)
-    text(im, p.get("rodape", "Segue pra ver mais modelos"), 1560, 50, font=FS, stroke=0); sc.append((im, 2.6)); return sc
+    text(im, p.get("rodape", "Segue pra ver mais modelos"), 1560, 50, font=FS, stroke=0); sc.append((im, 2.6))
+    return voiced(sc, ["ab_intro"] + ["r%d" % i for i in range(1, len(p["rodadas"]) + 1)] + ["ab_cta"])
 
 def v_nota(p):
     sc = []; k0 = p.get("capa", p["itens"][0][0]); im = shade(photo(k0, W, H)); ia(im)
@@ -125,19 +130,43 @@ def v_nota(p):
         im = shade(photo(k, W, H), .35, .55); ia(im); text(im, nome, 1480, 80); chip(im, "nota de 0 a 10?", 1640, 56, bg=YEL); sc.append((im, 2.2))
     im = Image.new("RGB", (W, H), NAVY); y = text(im, p.get("cta", "Comenta a nota de cada uma"), 700, 96)
     text(im, p.get("ex", "ex.: 10, 8, 9"), y + 30, 110, hl=True); text(im, p.get("rodape", "Segue a Casa em Fio pra ver mais"), 1560, 50, font=FS, stroke=0)
-    sc.append((im, 2.6)); return sc
+    sc.append((im, 2.6))
+    return voiced(sc, ["nota_intro"] + ["nota_item"] * len(p["itens"]) + ["nota_cta"])
+
+def dur(p):
+    try: return float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p],capture_output=True,text=True).stdout)
+    except Exception: return 0.0
+
+def voiced(sc, voices):
+    """voices: lista com o nome do clipe (motor/voz/<nome>.mp3) para cada cena, ou None."""
+    out = []
+    for (im, d), v in zip(sc, voices):
+        f = os.path.join(VOZ, v + ".mp3") if v else None
+        if f and os.path.exists(f): d = max(d, dur(f) + 0.45)
+        else: f = None
+        out.append((im, d, f))
+    return out
 
 def encode(sc, out):
+    sc = [x if len(x) == 3 else (x[0], x[1], None) for x in sc]
     tmp = out + "_tmp"; os.makedirs(tmp, exist_ok=True); lst = []
-    for i, (im, dur) in enumerate(sc):
+    for i, (im, dd, _) in enumerate(sc):
         pth = f"{tmp}/s{i}.png"; im.save(pth); c = f"{tmp}/c{i}.mp4"
-        vf = "format=yuv420p,loop=-1:1,trim=duration=%.2f,setpts=PTS-STARTPTS" % dur
+        vf = "format=yuv420p,loop=-1:1,trim=duration=%.2f,setpts=PTS-STARTPTS" % dd
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", "30", "-i", pth, "-vf", vf, "-r", "30", "-c:v", "libx264", "-crf", "20",
                         "-preset", "veryfast", "-pix_fmt", "yuv420p", c + ".t.mp4"], check=True); os.rename(c + ".t.mp4", c); lst.append(c)
-    open(f"{tmp}/l.txt", "w").write("".join(f"file '{c}'\n" for c in lst)); tot = sum(d for _, d in sc)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/l.txt", "-i", os.path.join(BASE, "music.mp3"),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", f"volume=0.35,afade=t=out:st={tot-1:.2f}:d=1", "-c:a", "aac", "-b:a", "128k",
-                    "-t", f"{tot:.2f}", "-movflags", "+faststart", out + ".mp4"], check=True)
+    open(f"{tmp}/l.txt", "w").write("".join(f"file '{c}'\n" for c in lst)); tot = sum(x[1] for x in sc)
+    ins = ["-f", "concat", "-safe", "0", "-i", f"{tmp}/l.txt", "-stream_loop", "-1", "-i", os.path.join(BASE, "music.mp3")]
+    vs, t, k = [], 0.0, 2
+    for im, dd, f in sc:
+        if f: ins += ["-i", f]; vs.append((k, int((t + 0.12) * 1000))); k += 1
+        t += dd
+    mv = 0.12 if vs else 0.35
+    fc = f"[1:a]volume={mv},atrim=0:{tot:.2f},afade=t=out:st={tot-1:.2f}:d=1[m]"
+    for j, (idx, ms) in enumerate(vs): fc += f";[{idx}:a]adelay={ms}|{ms},volume=1.6[v{j}]"
+    fc += ";[m]" + "".join(f"[v{j}]" for j in range(len(vs))) + f"amix=inputs={len(vs)+1}:duration=first:normalize=0[a]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "160k", "-t", f"{tot:.2f}", "-movflags", "+faststart", out + ".mp4"], check=True)
     subprocess.run(["rm", "-rf", tmp])
 
 # ---------- carrossel ----------
