@@ -1,0 +1,139 @@
+{
+ "data": "2026-12-24",
+ "itens": [
+  {
+   "tipo": "ranking",
+   "nome": "P1_Qual_acessorio",
+   "hora": "12:00",
+   "capa": "26_modelo@0.25",
+   "titulo": "Qual acessório de crochê",
+   "destaque": "vai com você pra praia?",
+   "itens": [
+    [
+     "26_modelo@0.25",
+     "Chapéu de aba larga"
+    ],
+    [
+     "27_modelo@0.25",
+     "Viseira"
+    ],
+    [
+     "poch_pochete_girassol@0.45",
+     "Pochete girassol"
+    ],
+    [
+     "19_modelo@0.2",
+     "Bolsa de praia"
+    ],
+    [
+     "poch_pochete_square@0.45",
+     "Pochete de quadradinhos"
+    ]
+   ],
+   "fim": "Qual vai com você?",
+   "cta": "Comenta o número",
+   "nota": "(eu levo o 4)",
+   "tt": "Qual acessório de crochê vai com você pra praia?",
+   "legenda": "Qual acessório de crochê vai com você pra praia? 🏖️\nComenta o número 👇\n\n1 · Chapéu de aba larga\n2 · Viseira\n3 · Pochete girassol\n4 · Bolsa de praia\n5 · Pochete de quadradinhos\n\n(imagens ilustrativas feitas com IA)\n\n#crochê #chapeudecroche #bolsadecroche #crochedepraia #crochetok"
+  },
+  {
+   "tipo": "carrossel",
+   "nome": "T_Cuidar_da_peca",
+   "hora": "18:00",
+   "capa": "19_modelo@0.2",
+   "titulo": "Como cuidar da peça de crochê",
+   "destaque": "depois da praia",
+   "chip": "salva pra não estragar a sua",
+   "itens": [
+    [
+     "01_modelo@0.2",
+     "Enxágue em água doce",
+     "sal e cloro ressecam o fio: tire logo que chegar"
+    ],
+    [
+     "10_detalhe@0.5",
+     "Não torça",
+     "aperte com a mão ou enrole numa toalha"
+    ],
+    [
+     "11_modelo@0.15",
+     "Seque deitada, à sombra",
+     "pendurada molhada, a peça estica"
+    ],
+    [
+     "20_modelo@0.2",
+     "Guarde dobrada",
+     "cabide deixa marca e alonga as alças"
+    ],
+    [
+     "21_produto@0.4",
+     "Lave à mão",
+     "sabão neutro e água fria duram mais"
+    ]
+   ],
+   "fim": "Você já fazia isso?",
+   "fim_destaque": "Comenta sim ou não",
+   "fim_sub": "Manda pra quem tem peça de crochê",
+   "tt": "Como cuidar da peça de crochê depois da praia",
+   "legenda": "Como cuidar da peça de crochê depois da praia pra ela durar 🧶\nSalva pra não estragar a sua 📌 e comenta: você já fazia isso?\n\n(imagens ilustrativas feitas com IA)\n\n#crochê #dicasdecroche #crochedepraia #biquinidecroche #crochetok"
+  },
+  {
+   "tipo": "ab",
+   "nome": "P3_Natal_na_praia",
+   "hora": "21:00",
+   "capa": "17_modelo@0.2",
+   "titulo": "Natal na praia",
+   "sub": "monta seu look: A ou B?",
+   "rodadas": [
+    [
+     "Rodada 1: biquíni",
+     "01_modelo@0.2",
+     "23_modelo"
+    ],
+    [
+     "Rodada 2: saída",
+     "10_modelo@0.15",
+     "07_modelo@0.15"
+    ],
+    [
+     "Rodada 3: acessório",
+     "20_modelo@0.2",
+     "19_modelo@0.2"
+    ]
+   ],
+   "cta": "Me conta seu look de Natal",
+   "ex": "ex.: A A B",
+   "tt": "Natal na praia: monta seu look de crochê",
+   "legenda": "Feliz Natal da Casa em Fio 🎄🏖️\nMonta seu look de crochê pro Natal na praia: A ou B em cada rodada. Comenta sua combinação 👇\n\n(imagens ilustrativas feitas com IA)\n\n#natal #crochê #crochedepraia #lookdepraia #crochetok"
+  },
+  {
+   "tipo": "story",
+   "nome": "S1_feliz_natal",
+   "hora": "10:00",
+   "foto": "vo_fiinha",
+   "titulo": "Feliz Natal!",
+   "texto": "Obrigada por estar aqui com a gente"
+  },
+  {
+   "tipo": "story",
+   "nome": "S2_pergunta",
+   "hora": "15:00",
+   "foto": null,
+   "destaque": "Pergunta de Natal:",
+   "titulo": "você já deu crochê de presente?",
+   "chips": [
+    "manda 1 = já dei",
+    "manda 2 = ainda não"
+   ]
+  },
+  {
+   "tipo": "story",
+   "nome": "S3_cuidados",
+   "hora": "18:15",
+   "foto": "19_modelo@0.2",
+   "destaque": "Cuidados",
+   "titulo": "com o crochê",
+   "texto": "Tá no feed. Salva lá!"
+  }
+ ]
+}

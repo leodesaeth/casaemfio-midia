@@ -1,0 +1,137 @@
+{
+ "data": "2026-12-23",
+ "itens": [
+  {
+   "tipo": "ranking",
+   "nome": "P1_Manda_pra_amiga",
+   "hora": "12:00",
+   "capa": "23_modelo",
+   "titulo": "Manda pra amiga que",
+   "destaque": "usaria o número…",
+   "itens": [
+    [
+     "23_modelo",
+     "Top com franjas"
+    ],
+    [
+     "16_modelo@0.15",
+     "Cropped frente única"
+    ],
+    [
+     "13_modelo@0.15",
+     "Vestido frente única"
+    ],
+    [
+     "09_modelo@0.15",
+     "Saia de tela"
+    ],
+    [
+     "22_modelo",
+     "Costas cruzadas"
+    ]
+   ],
+   "fim": "Qual é a cara da sua amiga?",
+   "cta": "Marca ela aqui",
+   "nota": "e diz o número",
+   "tt": "Manda pra amiga que usaria esse crochê",
+   "legenda": "Manda pra amiga que usaria o número… 👯‍♀️\nMarca ela e diz qual é a cara dela 👇\n\n1 · Top com franjas\n2 · Cropped frente única\n3 · Vestido frente única\n4 · Saia de tela\n5 · Costas cruzadas\n\n(imagens ilustrativas feitas com IA)\n\n#crochê #crochedepraia #modapraia #biquinidecroche #crochetok"
+  },
+  {
+   "tipo": "carrossel",
+   "nome": "T_Reveillon_5_ideias",
+   "hora": "18:00",
+   "capa": "10_modelo@0.15",
+   "titulo": "5 looks de crochê",
+   "destaque": "pra virada do ano",
+   "chip": "salva pra montar o seu",
+   "itens": [
+    [
+     "14_produto@0.3",
+     "Kaftan claro",
+     "solto, fresco e fácil de usar com sandália rasteira"
+    ],
+    [
+     "11_modelo@0.15",
+     "Vestido de tela curto",
+     "por cima de um biquíni branco ou nude"
+    ],
+    [
+     "17_modelo@0.2",
+     "Blusa de tela + short",
+     "o look mais confortável pra festa na areia"
+    ],
+    [
+     "07_modelo@0.15",
+     "Saia pareô longa",
+     "com top claro, vira conjunto"
+    ],
+    [
+     "18_modelo@0.15",
+     "Kimono com franjas",
+     "por cima de qualquer look branco"
+    ]
+   ],
+   "fim": "Qual vai ser o seu?",
+   "fim_destaque": "Comenta de 1 a 5",
+   "fim_sub": "Manda pra quem vai passar a virada com você",
+   "tt": "5 looks de crochê pra virada do ano",
+   "legenda": "5 looks de crochê pra virada do ano 🤍 Calor forte esse verão e crochê é leve, então combina.\nSalva pra montar o seu e comenta de 1 a 5 👇\n\n(imagens ilustrativas feitas com IA)\n\n#reveillon #lookdereveillon #crochê #anonovo #lookbranco"
+  },
+  {
+   "tipo": "nota",
+   "nome": "P3_Nota_0_a_10",
+   "hora": "21:00",
+   "capa": "05_modelo@0.2",
+   "titulo": "Que nota você dá",
+   "destaque": "pra esses conjuntos?",
+   "itens": [
+    [
+     "05_modelo@0.2",
+     "Top + hot pants"
+    ],
+    [
+     "25_modelo@0.1",
+     "Biquíni com argolas"
+    ],
+    [
+     "24_modelo",
+     "Asa-delta marinho"
+    ]
+   ],
+   "cta": "Comenta a nota de cada um",
+   "ex": "ex.: 10, 8, 9",
+   "tt": "Nota de 0 a 10 pra esses conjuntos de crochê",
+   "legenda": "Que nota você dá pra esses conjuntos de crochê? 🧶\nComenta a nota de cada um 👇 (ex.: 10, 8, 9)\n\n(imagens ilustrativas feitas com IA)\n\n#crochê #biquinidecroche #crochedepraia #modapraia #crochetok"
+  },
+  {
+   "tipo": "story",
+   "nome": "S1_bom_dia",
+   "hora": "09:00",
+   "foto": "vo_fiinha",
+   "titulo": "Bom dia!",
+   "texto": "Hoje é dia de marcar a amiga. Olha o post do meio-dia"
+  },
+  {
+   "tipo": "story",
+   "nome": "S2_pergunta",
+   "hora": "15:00",
+   "foto": null,
+   "destaque": "Me conta:",
+   "titulo": "qual peça você mais quer aprender?",
+   "chips": [
+    "manda 1 = biquíni",
+    "manda 2 = saída de praia",
+    "manda 3 = bolsa ou chapéu"
+   ]
+  },
+  {
+   "tipo": "story",
+   "nome": "S3_looks",
+   "hora": "18:15",
+   "foto": "11_modelo@0.15",
+   "destaque": "5 looks",
+   "titulo": "pra virada",
+   "texto": "Tá no feed. Salva lá!"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "data": "2026-12-22",
+ "itens": [
+  {
+   "tipo": "ranking",
+   "nome": "P1_Qual_saida_de_praia",
+   "hora": "12:00",
+   "capa": "10_modelo@0.15",
+   "titulo": "Qual saída de praia de crochê",
+   "destaque": "você usaria?",
+   "itens": [
+    [
+     "10_modelo@0.15",
+     "Saída com franjas"
+    ],
+    [
+     "11_modelo@0.15",
+     "Vestido de tela curto"
+    ],
+    [
+     "07_modelo@0.15",
+     "Saia pareô longa"
+    ],
+    [
+     "18_modelo@0.15",
+     "Kimono de praia"
+    ],
+    [
+     "12_modelo@0.15",
+     "Vestido longo"
+    ]
+   ],
+   "fim": "Qual você usaria?",
+   "cta": "Comenta o número",
+   "nota": "(eu sou do 4)",
+   "tt": "Qual saída de praia de crochê você usaria?",
+   "legenda": "Qual dessas saídas de praia de crochê você usaria? 👀\nComenta o número 👇 e manda pra amiga que ia roubar a sua 😅\n\n1 · Saída com franjas\n2 · Vestido de tela curto\n3 · Saia pareô longa\n4 · Kimono de praia\n5 · Vestido longo\n\n(imagens ilustrativas feitas com IA)\n\n#crochê #saidadepraia #crochedepraia #modapraia #crochetok"
+  },
+  {
+   "tipo": "carrossel",
+   "nome": "T_Erros_biquini_largo",
+   "hora": "18:00",
+   "capa": "01_modelo@0.2",
+   "titulo": "5 erros que deixam o biquíni de crochê",
+   "destaque": "largo ou torto",
+   "chip": "salva antes de começar o próximo",
+   "itens": [
+    [
+     "01_detalhe@0.5",
+     "Pular a amostra",
+     "faça 10 x 10 cm antes: é ela que diz se o tamanho vai bater"
+    ],
+    [
+     "03_modelo@0.2",
+     "Agulha grossa demais",
+     "ponto aberto estica na água; teste meio número abaixo"
+    ],
+    [
+     "04_modelo@0.3",
+     "Fio que lasseia",
+     "prefira algodão mercerizado, que mantém melhor a forma"
+    ],
+    [
+     "02_modelo@0.2",
+     "Não provar no meio",
+     "prove antes de fechar: ajustar depois dá mais trabalho"
+    ],
+    [
+     "05_modelo@0.3",
+     "Tensão que muda",
+     "mão mais solta no fim deixa um lado maior que o outro"
+    ]
+   ],
+   "fim": "Qual desses você já cometeu?",
+   "fim_destaque": "Comenta o número",
+   "fim_sub": "Manda pra amiga que tá começando no crochê",
+   "tt": "5 erros que deixam o biquíni de crochê largo",
+   "legenda": "5 erros que deixam o biquíni de crochê largo ou torto (e como evitar) 🧶\nSalva pra lembrar antes de começar o próximo 📌\n\nQual desses você já cometeu? Comenta o número 👇\n(imagens ilustrativas feitas com IA)\n\n#crochê #biquinidecroche #dicasdecroche #crocheparainiciantes #crochetok"
+  },
+  {
+   "tipo": "ab",
+   "nome": "P3_Reveillon_A_ou_B",
+   "hora": "21:00",
+   "capa": "14_produto@0.3",
+   "titulo": "Look de Réveillon",
+   "sub": "de crochê: A ou B?",
+   "rodadas": [
+    [
+     "Rodada 1: vestido",
+     "11_modelo@0.15",
+     "14_produto@0.3"
+    ],
+    [
+     "Rodada 2: parte de cima",
+     "17_modelo@0.2",
+     "21_modelo@0.15"
+    ],
+    [
+     "Rodada 3: por cima",
+     "18_modelo@0.15",
+     "10_modelo@0.15"
+    ]
+   ],
+   "cta": "Me conta seu look da virada",
+   "ex": "ex.: B A A",
+   "tt": "Look de Réveillon de crochê: A ou B?",
+   "legenda": "Look de Réveillon de crochê 🤍 Crochê tá entre as apostas pra virada desse ano.\nEscolhe A ou B em cada rodada e comenta seu look 👇 (ex.: B A A)\n\n(imagens ilustrativas feitas com IA)\n\n#reveillon #lookdereveillon #crochê #anonovo #crochetok"
+  },
+  {
+   "tipo": "story",
+   "nome": "S1_bom_dia",
+   "hora": "09:00",
+   "foto": "vo_fiinha",
+   "titulo": "Bom dia!",
+   "texto": "Hoje tem enquete de saída de praia aqui no perfil"
+  },
+  {
+   "tipo": "story",
+   "nome": "S2_pergunta",
+   "hora": "15:00",
+   "foto": null,
+   "destaque": "Pergunta rápida:",
+   "titulo": "você vai passar a virada na praia?",
+   "chips": [
+    "manda 1 = praia",
+    "manda 2 = em casa"
+   ]
+  },
+  {
+   "tipo": "story",
+   "nome": "S3_reveillon",
+   "hora": "21:15",
+   "foto": "14_produto@0.3",
+   "destaque": "Look da virada",
+   "titulo": "de crochê",
+   "texto": "Saiu o A ou B no feed. Qual o seu?"
+  }
+ ]
+}
