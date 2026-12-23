@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-25",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Vestido_pra_amiga","hora":"12:00","capa":"12_modelo@0.15","voz_intro":"amiga",
+   "titulo":"Manda pra amiga","destaque":"que usaria o número…",
+   "itens":[["12_modelo@0.15","Vestido longo"],["11_modelo@0.15","Vestido de tela curto"],["13_modelo@0.15","Vestido frente única"],["15_modelo@0.15","Túnica"],["14_produto@0.3","Kaftan"]],
+   "fim":"Qual é a cara dela?","cta":"Comenta o número","nota":"(a minha amiga é o 2)",
+   "tt":"Manda pra amiga que usaria esse vestido de crochê",
+   "legenda":"Feliz Natal! 🎄 Manda pra amiga que usaria o número… 👯‍♀️\nMarca ela e comenta qual é a cara dela 👇\n\n1 · Vestido longo\n2 · Vestido de tela curto\n3 · Vestido frente única\n4 · Túnica\n5 · Kaftan\n\n#crochê #vestidodecroche #crochedepraia #modapraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Mala_de_praia","hora":"18:00","capa":"22_modelo@0.2",
+   "titulo":"Sua mala de praia de crochê","destaque":"pras férias de janeiro","chip":"salva pra montar a sua",
+   "itens":[["22_modelo@0.2","1 biquíni coringa","um modelo que combina com todas as saídas"],
+            ["06_modelo@0.2","1 saia pareô","vira saída, vai do mar pro almoço"],
+            ["16_modelo@0.2","1 cropped","com short ou saia já é look de passeio"],
+            ["28_modelo@0.2","1 chapéu","protege do sol e fecha o look"],
+            ["poch_pochete_lua@0.45","1 bolsinha","celular e chave sem pesar"]],
+   "fim":"Qual não pode faltar na sua?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Manda pra quem vai viajar com você",
+   "tt":"Mala de praia de crochê pras férias",
+   "legenda":"Sua mala de praia de crochê pras férias de janeiro 🧳🏖️\nSalva pra montar a sua 📌 e comenta: qual não pode faltar? (1 a 5) 👇\n\n#crochê #crochedepraia #maladeviagem #ferias #crochetok"},
+  {"tipo":"nota","nome":"P3_Nota_biquinis","hora":"21:00","capa":"25_modelo@0.2",
+   "titulo":"Que nota você dá","destaque":"pra esses biquínis?",
+   "itens":[["25_modelo@0.2","Argolas laterais"],["24_modelo@0.2","Asa-delta"],["03_modelo@0.2","Triangular"],["02_modelo@0.2","Top faixa"]],
+   "cta":"Comenta a nota de cada um","ex":"ex.: 10, 7, 9, 8",
+   "tt":"Nota de 0 a 10 pra esses biquínis de crochê",
+   "legenda":"Que nota você dá pra esses biquínis de crochê? 🧶\nComenta a nota de cada um 👇 (ex.: 10, 7, 9, 8)\n\n#biquinidecroche #crochê #crochedepraia #modapraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia_natal","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia de Natal!","texto":"Que o seu dia seja leve e cheio de gente querida"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Depois do Natal:","titulo":"onde você vai passar as férias?","chips":["manda 1 = praia","manda 2 = piscina"]},
+  {"tipo":"story","nome":"S3_nota","hora":"21:15","foto":"25_modelo@0.2","destaque":"Nota de 0 a 10","titulo":"pros biquínis","texto":"Tá no feed. Vai lá dar a sua!"}
+ ]
+}
