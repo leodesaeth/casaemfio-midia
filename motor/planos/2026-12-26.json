@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-26",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Look_virada","hora":"12:00","capa":"18_modelo@0.15",
+   "titulo":"Qual look de crochê","destaque":"você usaria na virada?",
+   "itens":[["18_modelo@0.15","Kimono"],["01_modelo@0.2","Cortininha"],["14_produto@0.3","Kaftan"],["21_modelo@0.2","Bandeau com argola"],["07_modelo@0.15","Saia pareô longa"]],
+   "cta":"Comenta o número","nota":"(eu sou do 1)",
+   "tt":"Qual look de crochê você usaria na virada?",
+   "legenda":"Qual look de crochê você usaria na virada? 🤍🥂\nComenta o número 👇 e manda pra amiga que vai passar o Réveillon com você\n\n1 · Kimono\n2 · Cortininha\n3 · Kaftan\n4 · Bandeau com argola\n5 · Saia pareô longa\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Mar_pro_almoco","hora":"18:00","capa":"09_modelo@0.2",
+   "titulo":"Do mar pro almoço","destaque":"5 peças de crochê que vão além da praia","chip":"salva pra usar nas férias",
+   "itens":[["09_modelo@0.2","Saia de tela","por cima do biquíni ou com body"],
+            ["16_modelo@0.2","Cropped frente única","com short jeans vira look de passeio"],
+            ["06_modelo@0.2","Saia pareô curta","amarra e já tá pronta pro almoço"],
+            ["15_modelo@0.2","Túnica","solta e fresca pro fim de tarde"],
+            ["13_modelo@0.2","Vestido frente única","com rasteirinha vai pro jantar"]],
+   "fim":"Qual você usaria fora da praia?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"Do mar pro almoço: 5 peças de crochê",
+   "legenda":"Do mar pro almoço: 5 peças de crochê que vão além da praia 🧶☀️\nSalva pra usar nas férias 📌 e comenta qual você usaria (1 a 5) 👇\n\n#crochê #crochedepraia #modapraia #ferias #crochetok"},
+  {"tipo":"ab","nome":"P3_Monta_look_virada","hora":"21:00","capa":"24_modelo@0.2",
+   "titulo":"Monta seu look","sub":"de virada na praia",
+   "rodadas":[["Rodada 1: biquíni","21_modelo@0.2","24_modelo@0.2"],["Rodada 2: saída","11_modelo@0.15","15_modelo@0.15"],["Rodada 3: chapéu","28_modelo@0.2","20_modelo@0.2"]],
+   "cta":"Me conta sua combinação","ex":"ex.: A B A",
+   "tt":"Monta seu look de crochê pra virada na praia",
+   "legenda":"Monta seu look de crochê pra virada na praia 🤍🌊\nEscolhe A ou B em cada rodada e comenta sua combinação 👇 (ex.: A B A)\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Sábado de descanso depois do Natal. Bora pra praia?"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Réveillon:","titulo":"onde você vai virar o ano?","chips":["manda 1 = na praia","manda 2 = em casa"]},
+  {"tipo":"story","nome":"S3_ab","hora":"21:15","foto":"24_modelo@0.2","destaque":"A ou B?","titulo":"Monta seu look de virada","texto":"Tá no feed. Vai lá montar o seu!"}
+ ]
+}
