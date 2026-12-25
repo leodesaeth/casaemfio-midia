@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-27",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Amiga_virada","hora":"12:00","capa":"17_modelo@0.2","voz_intro":"amiga",
+   "titulo":"Manda pra amiga","destaque":"que usaria na virada",
+   "itens":[["17_modelo@0.2","Blusa de tela"],["10_modelo@0.15","Saída com franjas"],["23_modelo@0.2","Triângulo com franjas"],["11_modelo@0.15","Vestido de tela curto"],["13_modelo@0.15","Vestido frente única"]],
+   "cta":"Marca ela e comenta o número","nota":"(eu sou do 2)",
+   "tt":"Manda pra amiga que usaria esse crochê na virada",
+   "legenda":"Manda pra amiga que usaria o número… na virada 🤍🥂\nMarca ela e comenta qual é a cara dela 👇\n\n1 · Blusa de tela\n2 · Saída com franjas\n3 · Triângulo com franjas\n4 · Vestido de tela curto\n5 · Vestido frente única\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Qual_biquini","hora":"18:00","capa":"02_modelo@0.2",
+   "titulo":"Qual biquíni de crochê","destaque":"combina com o seu jeito?","chip":"salva antes de escolher o seu",
+   "itens":[["02_modelo@0.2","Top faixa","pra quem quer marquinha reta"],
+            ["22_modelo@0.2","Costas cruzadas","um charme a mais nas costas"],
+            ["24_modelo@0.2","Asa-delta","cavado que alonga as pernas"],
+            ["04_modelo@0.2","Calcinha ajustável","amarra do jeito que você gosta"],
+            ["25_modelo@0.2","Argolas laterais","detalhe que aparece na foto"]],
+   "fim":"Qual é o seu estilo?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"Qual biquíni de crochê combina com você?",
+   "legenda":"Qual biquíni de crochê combina com o seu jeito? 👙🧶\nSalva antes de escolher o seu 📌 e comenta seu estilo (1 a 5) 👇\n\n#biquinidecroche #crochê #crochedepraia #modapraia #crochetok"},
+  {"tipo":"nota","nome":"P3_Nota_pochetes","hora":"21:00","capa":"poch_pochete_lua@0.3",
+   "titulo":"Que nota você dá","destaque":"pra essas pochetes de crochê?",
+   "itens":[["poch_pochete_lua@0.3","Pochete lua"],["poch_pochete_arco_iris@0.3","Pochete arco-íris"],["poch_pochete_minimal@0.3","Pochete minimal"],["poch_pochete_girassol@0.3","Pochete girassol"]],
+   "cta":"Comenta a nota de cada uma","ex":"ex.: 10, 7, 9, 8",
+   "tt":"Nota de 0 a 10 pra essas pochetes de crochê",
+   "legenda":"Que nota você dá pra essas pochetes de crochê? 🧶☀️\nComenta a nota de cada uma 👇 (ex.: 10, 7, 9, 8)\n\n#pochetedecroche #crochê #crochedepraia #acessoriosdecroche #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Domingo é dia de praia e de crochê."},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Na praia você é:","titulo":"time biquíni ou time saída?","chips":["manda 1 = biquíni","manda 2 = saída"]},
+  {"tipo":"story","nome":"S3_nota","hora":"21:15","foto":"poch_pochete_lua@0.3","destaque":"Nota de 0 a 10","titulo":"pras pochetes","texto":"Tá no feed. Vai lá dar a sua!"}
+ ]
+}

@@ -192,7 +192,7 @@ def story(p, out):
         im = Image.new("RGB", (W, H), CREAM); v = photo("vo_fiinha@0.3", 820, 820)
         m = Image.new("L", (820, 820), 0); ImageDraw.Draw(m).ellipse((0, 0, 820, 820), fill=255); im.paste(v, (130, 300), m)
         y = text(im, p.get("titulo", ""), 1180, 110, color=NAVY, stroke=0); text(im, p.get("texto", ""), y + 10, 60, color=NAVY, stroke=0, font=FS)
-        text(im, "Vó Fiinha · personagem virtual (imagem de IA)", 1780, 32, color=(90, 90, 90), stroke=0, font=FS)
+        text(im, "Vó Fiinha · personagem virtual", 1780, 32, color=(90, 90, 90), stroke=0, font=FS)
     elif p.get("foto"):
         im = shade(photo(p["foto"], W, H), .5, .6); ia(im)
         y = text(im, p.get("destaque", ""), 600, 100, hl=True); y = text(im, p.get("titulo", ""), y + 20, 90); text(im, p.get("texto", ""), y + 20, 70)
