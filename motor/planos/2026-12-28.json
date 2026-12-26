@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-28",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Chapeu_praia","hora":"12:00","capa":"26_modelo@0.15",
+   "titulo":"Qual chapéu de crochê","destaque":"vai com você pra praia?",
+   "itens":[["26_modelo@0.15","Chapéu aba larga"],["28_modelo@0.15","Panamá"],["20_modelo@0.15","Chapéu bucket"],["27_modelo@0.15","Viseira"],["19_modelo@0.2","Bolsa de praia"]],
+   "cta":"Comenta o número","nota":"(eu sou do 1)",
+   "tt":"Qual chapéu de crochê vai com você pra praia?",
+   "legenda":"Qual chapéu de crochê vai com você pra praia? 👒☀️\nComenta o número 👇 e manda pra amiga que vive esquecendo o chapéu\n\n1 · Chapéu aba larga\n2 · Panamá\n3 · Chapéu bucket\n4 · Viseira\n5 · Bolsa de praia (pra levar tudo)\n\n#chapeudecroche #crochê #crochedepraia #acessoriosdecroche #crochetok"},
+  {"tipo":"carrossel","nome":"T_Dicas_look_virada","hora":"18:00","capa":"11_modelo@0.15",
+   "titulo":"5 dicas pra usar crochê","destaque":"no look da virada","chip":"salva pra montar o seu",
+   "itens":[["11_modelo@0.15","Vestido de tela","por cima de um biquíni da mesma cor"],
+            ["18_modelo@0.15","Kimono aberto","sobre vestido liso, deixa o look leve"],
+            ["07_modelo@0.15","Saia pareô longa","com top de crochê vira conjunto"],
+            ["21_modelo@0.2","Peça clara","branco e off-white aparecem mais na foto"],
+            ["28_modelo@0.15","Um acessório só","chapéu ou bolsa, sem pesar o visual"]],
+   "fim":"Qual dica você vai usar?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"5 dicas pra usar crochê no look da virada",
+   "legenda":"5 dicas pra usar crochê no look da virada 🤍🥂\nSalva pra montar o seu 📌 e comenta qual dica você vai usar (1 a 5) 👇\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"nota","nome":"P3_Nota_looks_brancos","hora":"21:00","capa":"10_modelo@0.15",
+   "titulo":"Que nota você dá","destaque":"pra esses looks de crochê pra virada?",
+   "itens":[["10_modelo@0.15","Saída com franjas"],["12_modelo@0.15","Vestido longo"],["23_modelo@0.2","Triângulo com franjas"],["15_modelo@0.15","Túnica"]],
+   "cta":"Comenta a nota de cada um","ex":"ex.: 10, 8, 9, 7",
+   "tt":"Nota de 0 a 10 pra esses looks de crochê pra virada",
+   "legenda":"Que nota você dá pra esses looks de crochê pra virada? 🤍\nComenta a nota de cada um 👇 (ex.: 10, 8, 9, 7)\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Semana de Réveillon chegou!"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Na virada você vai de:","titulo":"branco ou colorido?","chips":["manda 1 = branco","manda 2 = colorido"]},
+  {"tipo":"story","nome":"S3_nota","hora":"21:15","foto":"10_modelo@0.15","destaque":"Nota de 0 a 10","titulo":"pros looks da virada","texto":"Tá no feed. Vai lá dar a sua!"}
+ ]
+}
