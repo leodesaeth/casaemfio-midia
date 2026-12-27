@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-29",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Amiga_virada","hora":"12:00","capa":"01_modelo@0.2","voz_intro":"amiga",
+   "titulo":"Manda pra amiga","destaque":"que usaria esse crochê na virada",
+   "itens":[["01_modelo@0.2","Cortininha"],["05_modelo@0.2","Top + hot pants"],["16_modelo@0.2","Cropped frente única"],["22_modelo@0.2","Costas cruzadas"],["12_modelo@0.15","Vestido longo"]],
+   "cta":"Marca ela e comenta o número","nota":"(a minha amiga é do 2)",
+   "tt":"Manda pra amiga que usaria esse crochê na virada",
+   "legenda":"Manda pra amiga que usaria o número… na virada 🤍🥂\nMarca ela e comenta qual é a cara dela 👇\n\n1 · Cortininha\n2 · Top + hot pants\n3 · Cropped frente única\n4 · Costas cruzadas\n5 · Vestido longo\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Erros_croche_virada","hora":"18:00","capa":"15_modelo@0.15",
+   "titulo":"5 erros com crochê","destaque":"no Réveillon na praia","chip":"salva antes da virada",
+   "itens":[["03_modelo@0.2","Forro de outra cor","biquíni da mesma cor da peça deixa o look limpo"],
+            ["09_modelo@0.2","Crochê da cabeça aos pés","1 ou 2 peças de crochê já bastam"],
+            ["06_modelo@0.2","Sapato pesado","rasteirinha ou pé na areia combina mais"],
+            ["13_modelo@0.15","Pendurar a peça molhada","seca deitada, na sombra, pra não deformar"],
+            ["04_modelo@0.2","Esquecer o enxágue","depois do mar, passa na água doce"]],
+   "fim":"Qual desses você já cometeu?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"5 erros com crochê no Réveillon na praia",
+   "legenda":"5 erros com crochê no Réveillon na praia 🤍🌊\nSalva antes da virada 📌 e comenta qual desses você já cometeu (1 a 5) 👇\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"ab","nome":"P3_AB_virada","hora":"21:00","capa":"07_modelo@0.15",
+   "titulo":"Monta seu look","sub":"de crochê pra virada",
+   "rodadas":[["Rodada 1: biquíni","23_modelo@0.2","25_modelo@0.2"],["Rodada 2: saída","07_modelo@0.15","17_modelo@0.15"],["Rodada 3: acessório","19_modelo@0.2","27_modelo@0.2"]],
+   "cta":"Me conta sua combinação","ex":"ex.: B A A",
+   "tt":"Monta seu look de crochê pra virada: A ou B?",
+   "legenda":"Monta seu look de crochê pra virada 🤍🥂\nEscolhe A ou B em cada rodada e comenta sua combinação 👇 (ex.: B A A)\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Faltam poucos dias pra virada. Já escolheu seu look?"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Look da virada:","titulo":"vestido ou saída?","chips":["manda 1 = vestido","manda 2 = saída"]},
+  {"tipo":"story","nome":"S3_erros","hora":"18:15","foto":"15_modelo@0.15","destaque":"5 erros","titulo":"com crochê na virada","texto":"Tá no feed. Salva antes do Réveillon!"}
+ ]
+}
