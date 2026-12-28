@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-30",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Biquini_virada","hora":"12:00","capa":"21_modelo@0.2",
+   "titulo":"Qual biquíni de crochê","destaque":"você usaria na virada?",
+   "itens":[["21_modelo@0.2","Bandeau com argola"],["23_modelo@0.2","Triângulo com franjas"],["24_modelo@0.2","Asa-delta"],["02_modelo@0.2","Top faixa"],["03_modelo@0.2","Triangular"]],
+   "cta":"Comenta o número","nota":"(eu sou do 2)",
+   "tt":"Qual biquíni de crochê você usaria na virada?",
+   "legenda":"Qual biquíni de crochê você usaria na virada? 🤍🥂\nComenta o número 👇 e manda pra amiga que vai pular as 7 ondas com você 🌊\n\n1 · Bandeau com argola\n2 · Triângulo com franjas\n3 · Asa-delta\n4 · Top faixa\n5 · Triangular\n\n#reveillon #lookdereveillon #biquinidecroche #crochê #crochetok"},
+  {"tipo":"carrossel","nome":"T_Combos_virada","hora":"18:00","capa":"17_modelo@0.15",
+   "titulo":"5 combinações de crochê","destaque":"pra virada na praia","chip":"salva pra amanhã",
+   "itens":[["21_modelo@0.2","Bandeau + saia longa","tudo claro deixa o look limpo"],
+            ["16_modelo@0.2","Cropped + short","vai da areia pro jantar"],
+            ["13_modelo@0.15","Vestido frente única","uma peça só resolve o look"],
+            ["18_modelo@0.2","Kimono por cima","esquenta quando venta à noite"],
+            ["19_modelo@0.2","Bolsa de praia","leva canga e celular juntos"]],
+   "fim":"Qual vai ser a sua?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"5 combinações de crochê pra virada na praia",
+   "legenda":"5 combinações de crochê pra virada na praia 🤍🌊\nSalva pra montar a sua amanhã 📌 e comenta qual vai ser (1 a 5) 👇\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"nota","nome":"P3_Nota_saidas_virada","hora":"21:00","capa":"12_modelo@0.15",
+   "titulo":"Que nota você dá","destaque":"pras saídas de crochê da virada?",
+   "itens":[["12_modelo@0.15","Vestido longo"],["09_modelo@0.2","Saia de tela"],["14_produto","Kaftan"],["06_modelo@0.2","Saia pareô curta"]],
+   "cta":"Comenta a nota de cada uma","ex":"ex.: 10, 9, 8, 7",
+   "tt":"Nota de 0 a 10 pras saídas de crochê da virada",
+   "legenda":"Que nota você dá pras saídas de crochê da virada? 🤍\nComenta a nota de cada uma 👇 (ex.: 10, 9, 8, 7)\n\n#reveillon #saidadepraia #crochê #crochedepraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Amanhã é a virada. Seu look de crochê já tá pronto?"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Na virada você vai de:","titulo":"biquíni ou vestido?","chips":["manda 1 = biquíni","manda 2 = vestido"]},
+  {"tipo":"story","nome":"S3_combos","hora":"18:15","foto":"17_modelo@0.15","destaque":"5 combinações","titulo":"de crochê pra virada","texto":"Tá no feed. Salva pra amanhã!"}
+ ]
+}
