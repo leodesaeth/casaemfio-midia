@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-31",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Amiga_virada","hora":"12:00","capa":"23_modelo@0.2","voz_intro":"amiga",
+   "titulo":"Manda pra amiga","destaque":"que vai usar o número… hoje à noite",
+   "itens":[["23_modelo@0.2","Triângulo com franjas"],["11_modelo@0.15","Vestido de tela curto"],["18_modelo@0.2","Kimono"],["05_modelo@0.2","Top + hot pants"],["07_modelo@0.15","Saia pareô longa"]],
+   "cta":"Marca a amiga","nota":"(eu sou do 3)",
+   "tt":"Manda pra amiga que vai usar esse crochê hoje na virada",
+   "legenda":"É hoje! 🤍🥂 Manda pra amiga que vai usar o número… na virada\nMarca ela e comenta qual é a cara dela 👇\n\n1 · Triângulo com franjas\n2 · Vestido de tela curto\n3 · Kimono\n4 · Top + hot pants\n5 · Saia pareô longa\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Checklist_virada","hora":"18:00","capa":"05_modelo@0.2",
+   "titulo":"Checklist da virada","destaque":"de crochê na praia","chip":"salva e confere antes de sair",
+   "itens":[["21_modelo@0.2","Biquíni claro","branco e off-white combinam com a noite"],
+            ["10_modelo@0.15","Saída leve","franjas balançam bonito na hora das ondas"],
+            ["18_modelo@0.2","Uma camada a mais","kimono ou blusa pra quando ventar"],
+            ["19_modelo@0.2","Bolsa de praia","cabe canga, celular e chinelo"],
+            ["26_modelo@0.15","Chapéu pra tarde","protege do sol até o fim do dia"]],
+   "fim":"Quantos você já tem?","fim_destaque":"Comenta de 0 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"Checklist de crochê pra virada na praia",
+   "legenda":"Checklist da virada de crochê na praia 🤍🌊\nSalva e confere antes de sair 📌 Quantos desses você já tem? Comenta de 0 a 5 👇\n\n#reveillon #lookdereveillon #crochê #crochedepraia #crochetok"},
+  {"tipo":"ab","nome":"P3_AB_ultimo_look","hora":"21:00","capa":"22_modelo@0.2",
+   "titulo":"Último look do ano","sub":"de crochê: A ou B?",
+   "rodadas":[["Rodada 1: biquíni","22_modelo@0.2","25_modelo@0.2"],["Rodada 2: saída","13_modelo@0.15","15_modelo@0.15"],["Rodada 3: acessório","19_modelo@0.2","28_modelo@0.15"]],
+   "cta":"Me conta sua combinação","ex":"ex.: A B A",
+   "tt":"Último look de crochê do ano: A ou B?",
+   "legenda":"Último look de crochê do ano 🤍🥂 Escolhe A ou B em cada rodada e comenta sua combinação 👇 (ex.: A B A)\nFeliz Ano Novo da Casa em Fio! 🌊\n\n#reveillon #anonovo #lookdereveillon #crochê #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"É hoje! Último dia do ano com crochê na praia.","rodape":"Vó Fiinha é personagem virtual"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Na virada você vai de:","titulo":"branco ou colorido?","chips":["manda 1 = branco","manda 2 = colorido"]},
+  {"tipo":"story","nome":"S3_checklist","hora":"18:15","foto":"05_modelo@0.2","destaque":"Checklist da virada","titulo":"de crochê na praia","texto":"Tá no feed. Salva e confere!"}
+ ]
+}
