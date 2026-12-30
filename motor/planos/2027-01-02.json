@@ -1,0 +1,30 @@
+{
+ "data": "2027-01-02",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Amiga_viagem","hora":"12:00","capa":"13_modelo@0.15","voz_intro":"amiga",
+   "titulo":"Manda pra amiga","destaque":"que vai viajar com você e usaria o número…",
+   "itens":[["13_modelo@0.15","Vestido frente única"],["16_modelo@0.2","Cropped frente única"],["06_modelo@0.2","Saia pareô curta"],["15_modelo@0.15","Túnica"],["02_modelo@0.2","Top faixa"]],
+   "cta":"Marca a amiga","nota":"(eu sou do 1)",
+   "tt":"Manda pra amiga que vai viajar com você",
+   "legenda":"Manda pra amiga que vai viajar com você nas férias 🧳🤍\nMarca ela e comenta qual número é a cara dela 👇\n\n1 · Vestido frente única\n2 · Cropped frente única\n3 · Saia pareô curta\n4 · Túnica\n5 · Top faixa\n\n#ferias #crochê #crochedepraia #modapraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Mala_ferias","hora":"18:00","capa":"09_modelo@0.2",
+   "titulo":"Mala de praia","destaque":"de crochê pras férias","chip":"salva pra montar a sua",
+   "itens":[["21_modelo@0.2","2 biquínis","um claro e um colorido pra variar"],
+            ["08_modelo@0.2","Canga","vira saia, toalha e lenço"],
+            ["12_modelo@0.15","Vestido longo","da praia pro jantar sem trocar"],
+            ["26_modelo@0.15","Chapéu","protege do sol o dia inteiro"],
+            ["poch_pochete_girassol@0.3","Pochete","celular e chave sempre à mão"]],
+   "fim":"Qual não pode faltar?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"Mala de praia de crochê pras férias",
+   "legenda":"Mala de praia de crochê pras férias de janeiro 🧳🏖️\nSalva pra montar a sua 📌 e comenta: qual não pode faltar? (1 a 5) 👇\n\n#ferias #crochê #crochedepraia #maladeviagem #crochetok"},
+  {"tipo":"ab","nome":"P3_AB_ferias","hora":"21:00","capa":"25_modelo@0.2",
+   "titulo":"Monta seu look","sub":"de férias de crochê: A ou B?",
+   "rodadas":[["Rodada 1: biquíni","25_modelo@0.2","03_modelo@0.2"],["Rodada 2: saída","10_modelo@0.15","07_modelo@0.15"],["Rodada 3: acessório","20_modelo@0.15","poch_pochete_lua@0.3"]],
+   "cta":"Me conta sua combinação","ex":"ex.: B A B",
+   "tt":"Monta seu look de férias de crochê: A ou B?",
+   "legenda":"Monta seu look de férias de crochê 🌊 Escolhe A ou B em cada rodada e comenta sua combinação 👇 (ex.: B A B)\n\n#ferias #lookdepraia #crochê #crochedepraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Sábado de férias pede crochê na praia.","rodape":"Vó Fiinha é personagem virtual"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Nas férias você vai:","titulo":"praia ou piscina?","chips":["manda 1 = praia","manda 2 = piscina"]},
+  {"tipo":"story","nome":"S3_mala","hora":"18:15","foto":"09_modelo@0.2","destaque":"Mala de praia","titulo":"de crochê pras férias","texto":"Tá no feed. Salva!"}
+ ]
+}

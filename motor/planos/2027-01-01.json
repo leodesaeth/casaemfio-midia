@@ -1,0 +1,30 @@
+{
+ "data": "2027-01-01",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Primeiro_biquini","hora":"12:00","capa":"24_modelo@0.2",
+   "titulo":"Primeiro biquíni de crochê do ano:","destaque":"qual você usaria?",
+   "itens":[["24_modelo@0.2","Asa-delta"],["25_modelo@0.2","Argolas laterais"],["03_modelo@0.2","Triangular"],["22_modelo@0.2","Costas cruzadas"],["01_modelo@0.2","Cortininha"]],
+   "cta":"Comenta o número","nota":"(eu sou do 2)",
+   "tt":"Primeiro biquíni de crochê do ano: qual você usaria?",
+   "legenda":"Feliz 2027! 🤍🌊 Qual vai ser seu primeiro biquíni de crochê do ano?\nComenta o número 👇 e manda pra amiga que vai pra praia com você nas férias\n\n1 · Asa-delta\n2 · Argolas laterais\n3 · Triangular\n4 · Costas cruzadas\n5 · Cortininha\n\n#anonovo #biquinidecroche #crochê #crochedepraia #crochetok"},
+  {"tipo":"carrossel","nome":"T_Erros_ferias","hora":"18:00","capa":"10_modelo@0.15",
+   "titulo":"5 erros que estragam","destaque":"seu crochê nas férias","chip":"salva antes de ir pra praia",
+   "itens":[["03_modelo@0.2","Deixar o sal secar","enxágue em água fria logo depois da praia"],
+            ["11_modelo@0.15","Torcer pra tirar a água","aperte com uma toalha, sem torcer"],
+            ["09_modelo@0.2","Pendurar molhado","seque deitado e na sombra pra não esticar"],
+            ["18_modelo@0.2","Secar no sol forte","o sol direto desbota a cor da linha"],
+            ["19_modelo@0.2","Guardar no cabide","guarde dobrado pra peça não alargar"]],
+   "fim":"Qual desses você já fez?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"5 erros que estragam seu crochê nas férias",
+   "legenda":"5 erros que estragam seu crochê nas férias 🧶🌊\nSalva antes de ir pra praia 📌 Qual desses você já cometeu? Comenta de 1 a 5 👇\n\n#crochê #dicasdecroche #crochedepraia #ferias #crochetok"},
+  {"tipo":"nota","nome":"P3_Nota_chapeus","hora":"21:00","capa":"28_modelo@0.15",
+   "titulo":"Que nota você dá","destaque":"pra esses chapéus de crochê?",
+   "itens":[["28_modelo@0.15","Panamá"],["20_modelo@0.15","Chapéu bucket"],["27_modelo@0.15","Viseira"],["26_modelo@0.15","Aba larga"]],
+   "cta":"Comenta a nota de 0 a 10",
+   "tt":"Nota de 0 a 10 pra esses chapéus de crochê",
+   "legenda":"Que nota você dá pra esses chapéus de crochê? 👒☀️ Comenta a nota de cada um 👇 (ex.: 10, 8, 9, 7)\n\n#chapeudecroche #crochê #crochedepraia #ferias #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Feliz 2027!","texto":"Que o ano venha cheio de praia e crochê.","rodape":"Vó Fiinha é personagem virtual"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Em 2027 você quer:","titulo":"fazer ou usar crochê?","chips":["manda 1 = fazer","manda 2 = usar"]},
+  {"tipo":"story","nome":"S3_erros","hora":"18:15","foto":"10_modelo@0.15","destaque":"5 erros que estragam","titulo":"seu crochê nas férias","texto":"Tá no feed. Salva!"}
+ ]
+}
