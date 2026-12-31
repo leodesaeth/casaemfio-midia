@@ -1,0 +1,29 @@
+{
+ "data": "2027-01-03",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Saida_domingo","hora":"12:00","capa":"17_modelo@0.15",
+   "titulo":"Qual saída de crochê","destaque":"você usaria no domingo de praia?",
+   "itens":[["17_modelo@0.15","Blusa de tela"],["11_modelo@0.15","Vestido de tela curto"],["18_modelo@0.15","Kimono"],["06_modelo@0.2","Saia pareô curta"],["12_modelo@0.15","Vestido longo"]],
+   "cta":"Comenta o número","nota":"(eu sou do 3)",
+   "tt":"Qual saída de crochê você usaria no domingo de praia?",
+   "legenda":"Qual saída de crochê você usaria no domingo de praia? 🌊🤍\nComenta o número 👇 e manda pra amiga que vai com você\n\n1 · Blusa de tela\n2 · Vestido de tela curto\n3 · Kimono\n4 · Saia pareô curta\n5 · Vestido longo\n\n#saidadepraia #crochê #crochedepraia #ferias #crochetok"},
+  {"tipo":"carrossel","nome":"T_Combina_tudo","hora":"18:00","capa":"21_modelo@0.2",
+   "titulo":"5 peças de crochê","destaque":"que combinam com tudo","chip":"salva pra montar seus looks",
+   "itens":[["03_modelo@0.2","Biquíni triangular","vai com saia, short ou vestido"],
+            ["08_modelo@0.2","Canga","vira saia, vestido ou toalha"],
+            ["15_modelo@0.15","Túnica","cobre o biquíni e vai pro almoço"],
+            ["20_modelo@0.15","Chapéu bucket","fecha qualquer look de sol"],
+            ["19_modelo@0.2","Bolsa de praia","leva tudo e combina com tudo"]],
+   "fim":"Qual você já tem?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"5 peças de crochê que combinam com tudo",
+   "legenda":"5 peças de crochê que combinam com tudo na praia 🧶🌊\nSalva pra montar seus looks das férias 📌 Qual você já tem? Comenta de 1 a 5 👇\n\n#crochê #crochedepraia #modapraia #ferias #crochetok"},
+  {"tipo":"nota","nome":"P3_Nota_pochetes","hora":"21:00","capa":"poch_pochete_arco_iris@0.3",
+   "titulo":"Que nota você dá","itens":[["poch_pochete_arco_iris@0.3","Pochete arco-íris"],["poch_pochete_girassol@0.3","Pochete girassol"],["poch_pochete_minimal@0.3","Pochete minimalista"],["poch_pochete_square@0.3","Pochete quadrada"]],
+   "cta":"Comenta a nota de cada uma",
+   "tt":"Nota de 0 a 10 pra essas pochetes de crochê",
+   "legenda":"Que nota você dá pra essas pochetes de crochê? 🌈🌻 Comenta a nota de cada uma 👇 (ex.: 10, 8, 9, 7)\n\n#pochetedecroche #crochê #acessoriosdecroche #ferias #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Domingo de férias: agulha, linha e praia.","rodape":"Vó Fiinha é personagem virtual"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"Na praia você prefere:","titulo":"saída curta ou longa?","chips":["manda 1 = curta","manda 2 = longa"]},
+  {"tipo":"story","nome":"S3_combina","hora":"18:15","foto":"21_modelo@0.2","destaque":"5 peças de crochê","titulo":"que combinam com tudo","texto":"Tá no feed. Salva!"}
+ ]
+}
