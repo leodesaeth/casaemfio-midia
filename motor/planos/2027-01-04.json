@@ -1,0 +1,30 @@
+{
+ "data": "2027-01-04",
+ "itens": [
+  {"tipo":"ranking","nome":"P1_Amiga_biquini","hora":"12:00","capa":"23_modelo@0.2","voz_intro":"amiga",
+   "titulo":"Qual biquíni de crochê","destaque":"é a cara da sua amiga?",
+   "itens":[["23_modelo@0.2","Triângulo com franjas"],["22_modelo@0.2","Costas cruzadas"],["05_modelo@0.2","Top + hot pants"],["01_modelo@0.2","Cortininha"],["04_modelo@0.2","Calcinha ajustável"]],
+   "cta":"Manda pra ela e comenta o número","nota":"(a minha é do 2)",
+   "tt":"Qual biquíni de crochê é a cara da sua amiga?",
+   "legenda":"Qual biquíni de crochê é a cara da sua amiga? 👯‍♀️🌊\nManda esse vídeo pra ela e comenta o número 👇\n\n1 · Triângulo com franjas\n2 · Costas cruzadas\n3 · Top + hot pants\n4 · Cortininha\n5 · Calcinha ajustável\n\n#biquinidecroche #crochê #crochedepraia #ferias #crochetok"},
+  {"tipo":"carrossel","nome":"T_Dia_de_praia","hora":"18:00","capa":"07_modelo@0.15",
+   "titulo":"5 looks de crochê","destaque":"pra um dia inteiro de praia","chip":"salva pras férias",
+   "itens":[["24_modelo@0.2","Manhã: biquíni asa-delta","sol cedo e mar calmo"],
+            ["27_modelo@0.15","Meio-dia: viseira","protege o rosto e deixa o cabelo solto"],
+            ["16_modelo@0.2","Almoço: cropped frente única","vai do quiosque pro passeio"],
+            ["07_modelo@0.15","Fim de tarde: saia pareô longa","leve pro pôr do sol"],
+            ["13_modelo@0.15","Noite: vestido frente única","do banho de mar pro jantar"]],
+   "fim":"Qual horário é o seu?","fim_destaque":"Comenta de 1 a 5","fim_sub":"Segue a Casa em Fio",
+   "tt":"5 looks de crochê pra um dia inteiro de praia",
+   "legenda":"5 looks de crochê pra um dia inteiro de praia ☀️🌅\nDa manhã até a noite. Salva pras férias 📌 Qual é o seu horário preferido? Comenta de 1 a 5 👇\n\n#crochê #crochedepraia #lookdepraia #ferias #crochetok"},
+  {"tipo":"ab","nome":"P3_AB_segunda","hora":"21:00","capa":"26_modelo@0.15",
+   "titulo":"Segunda de férias","sub":"monta seu look de crochê",
+   "rodadas":[["Rodada 1: biquíni","02_modelo@0.2","25_modelo@0.2"],["Rodada 2: saída","09_modelo@0.2","14_produto@0.3"],["Rodada 3: chapéu","26_modelo@0.15","28_modelo@0.15"]],
+   "cta":"Me conta sua combinação","ex":"ex.: A B A",
+   "tt":"Segunda de férias: monta seu look de crochê (A ou B)",
+   "legenda":"Segunda de férias e a praia te esperando 🌊🤍 Escolhe A ou B em cada rodada e comenta sua combinação 👇 (ex.: A B A)\n\n#ferias #lookdepraia #crochê #crochedepraia #crochetok"},
+  {"tipo":"story","nome":"S1_bom_dia","hora":"09:00","foto":"vo_fiinha","titulo":"Bom dia!","texto":"Segunda de férias: quem vai pra praia hoje?","rodape":"Vó Fiinha é personagem virtual"},
+  {"tipo":"story","nome":"S2_pergunta","hora":"15:00","foto":null,"destaque":"No biquíni de crochê você prefere:","titulo":"com franja ou sem franja?","chips":["manda 1 = com franja","manda 2 = sem franja"]},
+  {"tipo":"story","nome":"S3_dia_praia","hora":"18:15","foto":"07_modelo@0.15","destaque":"5 looks de crochê","titulo":"pra um dia inteiro de praia","texto":"Tá no feed. Salva!"}
+ ]
+}
